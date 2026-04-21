@@ -1,0 +1,47 @@
+{
+  "employee": [
+    {
+      "id": 101,
+      "name": "Jonny",
+      "location": "India",
+      "phone": "923456789",
+      "designation": "Manager"
+      
+    },
+    {
+      "id": 102,
+      "name": "Karan",
+      "location": "US",
+      "phone": "1606232989",
+      "designation": "CEO"
+    },
+    {
+      "id": 103,
+      "name": "Shruthi",
+      "location": "Canada",
+      "phone": "1342781842",
+      "designation": "Software Engineer"
+    },
+    {
+      "id": 104,
+      "name": "Alisa",
+      "location": "Australia",
+      "phone": "2038178949",
+      "designation": "Fashion Designer"
+    },
+    {
+      "id": 105,
+      "name": "Mary",
+      "location": "France",
+      "phone": "59829823",
+      "designation": "Lawyer"
+    },
+    {
+      "id": 106,
+      "name": "Kim Chow",
+      "location": "Singapore",
+      "phone": "629829",
+      "designation": "Senior Tech Lead"
+    }
+  ]
+}
