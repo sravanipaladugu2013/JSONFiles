@@ -1,0 +1,14 @@
+{
+  "students": [
+    { "id": 1, "name": "John", "course": "Java", "marks": 85 },
+    { "id": 2, "name": "Kim", "course": "Python", "marks": 90 },
+    { "id": 3, "name": "Raj", "course": "Selenium", "marks": 78 },
+    { "id": 4, "name": "Sara", "course": "Playwright", "marks": 88 },
+    { "id": 5, "name": "David", "course": "C#", "marks": 82 },
+    { "id": 6, "name": "Anu", "course": "JavaScript", "marks": 91 },
+    { "id": 7, "name": "Vikram", "course": "Angular", "marks": 76 },
+    { "id": 8, "name": "Neha", "course": "React", "marks": 89 },
+    { "id": 9, "name": "Arun", "course": "NodeJS", "marks": 84 },
+    { "id": 10, "name": "Divya", "course": "TypeScript", "marks": 87 }
+  ]
+}

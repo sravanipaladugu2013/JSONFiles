@@ -1,0 +1,14 @@
+{
+  "banking": [
+    { "id": 1, "name": "Ravi Kumar", "accountType": "Savings", "balance": 25000 },
+    { "id": 2, "name": "Anita Sharma", "accountType": "Current", "balance": 55000 },
+    { "id": 3, "name": "Rahul Verma", "accountType": "Savings", "balance": 18000 },
+    { "id": 4, "name": "Priya Singh", "accountType": "Fixed Deposit", "balance": 120000 },
+    { "id": 5, "name": "Amit Patel", "accountType": "Savings", "balance": 30000 },
+    { "id": 6, "name": "Sneha Reddy", "accountType": "Current", "balance": 45000 },
+    { "id": 7, "name": "Kiran Rao", "accountType": "Savings", "balance": 22000 },
+    { "id": 8, "name": "Meena Iyer", "accountType": "Fixed Deposit", "balance": 150000 },
+    { "id": 9, "name": "Arjun Das", "accountType": "Savings", "balance": 27000 },
+    { "id": 10, "name": "Pooja Nair", "accountType": "Current", "balance": 60000 }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "patients": [
+    { "id": 1, "name": "Ramesh", "age": 45, "disease": "Diabetes" },
+    { "id": 2, "name": "Sita", "age": 30, "disease": "Flu" },
+    { "id": 3, "name": "Mohan", "age": 50, "disease": "Hypertension" },
+    { "id": 4, "name": "Lakshmi", "age": 28, "disease": "Asthma" },
+    { "id": 5, "name": "Karthik", "age": 35, "disease": "Allergy" },
+    { "id": 6, "name": "Radha", "age": 40, "disease": "Arthritis" },
+    { "id": 7, "name": "Sunil", "age": 60, "disease": "Heart Disease" },
+    { "id": 8, "name": "Geetha", "age": 33, "disease": "Migraine" },
+    { "id": 9, "name": "Manoj", "age": 27, "disease": "Fever" },
+    { "id": 10, "name": "Anil", "age": 55, "disease": "Cholesterol" }
+  ]
+}
